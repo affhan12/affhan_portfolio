@@ -95,4 +95,21 @@
       }
     });
   }
+
+  // Project dialogs
+  document.querySelectorAll('[data-open]').forEach(function (btn) {
+    var dlg = document.getElementById(btn.getAttribute('data-open'));
+    if (!dlg) return;
+    btn.addEventListener('click', function () {
+      if (typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', '');
+      document.body.classList.add('modal-open');
+    });
+    dlg.addEventListener('close', function () { document.body.classList.remove('modal-open'); });
+    dlg.addEventListener('click', function (e) {
+      if (e.target === dlg || e.target.hasAttribute('data-close')) {
+        if (typeof dlg.close === 'function') dlg.close(); else dlg.removeAttribute('open');
+        document.body.classList.remove('modal-open');
+      }
+    });
+  });
 })();

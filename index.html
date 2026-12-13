@@ -220,88 +220,92 @@
     <div class="section-head reveal">
       <span class="eyebrow">Academic Projects</span>
       <h2>Selected work</h2>
-      <p>Machine learning, data science and software projects from my studies. The ML notebooks are in my public <a class="inline-link" href="https://github.com/affhan12/ML-CourseWork" target="_blank" rel="noopener noreferrer">coursework repository</a>.</p>
+      <p>Machine learning, data science and software projects from my studies. Open the ML card to see the notebooks behind it.</p>
     </div>
     <div class="projects">
+
+      <article class="project reveal">
+        <div class="project__head"><span class="project__type">Machine Learning · Data Science</span></div>
+        <div class="project__body">
+          <h3>ML Course Projects</h3>
+          <p>Four notebooks from my machine learning and data science courses: stroke prediction, Titanic survival, weight initialization in deep networks and US accident severity.</p>
+          <div class="chips"><span class="tag tag--cyan">Python</span><span class="tag tag--cyan">scikit-learn</span><span class="tag tag--cyan">XGBoost</span><span class="tag tag--cyan">PyTorch</span></div>
+        </div>
+        <div class="project__foot">
+          <button type="button" class="btn btn--outline btn--sm" data-open="mlDialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg> View 4 projects</button>
+          <a class="btn btn--ghost" href="https://github.com/affhan12/ML-CourseWork" target="_blank" rel="noopener noreferrer">GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </article>
 
       <article class="project reveal">
         <div class="project__head"><span class="project__type">Software Engineering · SE-331</span></div>
         <div class="project__body">
           <h3>TenderIQ Bangladesh</h3>
-          <p>A full-stack web platform that turns public e-GP tender notices into a searchable dataset, classifies tenders into 10 procurement domains with a scikit-learn model, and gives companies a rule-based preliminary eligibility check. Deployed as a demo on Render's free plan, so the first load can take a moment. AI assistance is documented in the repository.</p>
+          <p>A full-stack platform that classifies public e-GP tenders into 10 procurement domains and gives companies a rule-based preliminary eligibility check. The demo runs on Render's free plan, so the first load can be slow. AI assistance is documented in the repository.</p>
           <div class="chips"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">MySQL</span><span class="tag">scikit-learn</span></div>
         </div>
-        <div class="project__foot"><a class="btn btn--ghost" href="https://tenderiq-bd.onrender.com/login" target="_blank" rel="noopener noreferrer">Live demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a><a class="btn btn--ghost" href="https://github.com/affhan12/TenderIQ-Bangladesh-Public" target="_blank" rel="noopener noreferrer">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div>
-      </article>
-
-      <article class="project reveal">
-        <div class="project__head"><span class="project__type">Machine Learning · ML1 Lab Final</span></div>
-        <div class="project__body">
-          <h3>Stroke Prediction</h3>
-          <p>Compared seven classification models on a dataset of 5,109 patients. Handled class imbalance and judged models by ROC-AUC and stroke recall instead of accuracy alone. The tuned Logistic Regression reached a ROC-AUC of 0.842.</p>
-          <div class="chips"><span class="tag tag--cyan">Python</span><span class="tag tag--cyan">scikit-learn</span><span class="tag tag--cyan">XGBoost</span><span class="tag tag--cyan">Logistic Regression</span></div>
-        </div>
-        <div class="project__foot"><a class="btn btn--ghost" href="https://github.com/affhan12/ML-CourseWork/blob/main/ML-1/Stroke_Prediction_ML1_tuned.ipynb" target="_blank" rel="noopener noreferrer">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div>
-      </article>
-
-      <article class="project reveal">
-        <div class="project__head"><span class="project__type">Deep Learning · ML2 Team Project</span></div>
-        <div class="project__body">
-          <h3>Weight Initialization in Deep MLPs</h3>
-          <p>Trained a 5-layer PyTorch network on the make_moons dataset with four weight-initialization methods and tracked loss, gradients and dead ReLU neurons. He initialization reached 98.5% test accuracy. Built with teammates Fariha and Tapti.</p>
-          <div class="chips"><span class="tag tag--cyan">Python</span><span class="tag tag--cyan">PyTorch</span><span class="tag tag--cyan">Deep Learning</span></div>
-        </div>
-        <div class="project__foot"><a class="btn btn--ghost" href="https://github.com/affhan12/ML-CourseWork/blob/main/ML-1/Project_8_ml2.ipynb" target="_blank" rel="noopener noreferrer">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div>
-      </article>
-
-      <article class="project reveal">
-        <div class="project__head"><span class="project__type">Data Science</span></div>
-        <div class="project__body">
-          <h3>US Accident Data Analysis</h3>
-          <p>Predicted accident severity from location, time, weather and road features in the US Accidents dataset (2016–2023). Compared four models after preprocessing and exploratory analysis. XGBoost reached 93.4% accuracy and an F1 score of 0.93.</p>
-          <div class="chips"><span class="tag tag--cyan">Python</span><span class="tag tag--cyan">XGBoost</span><span class="tag tag--cyan">KNN</span><span class="tag tag--cyan">Decision Tree</span><span class="tag tag--cyan">Logistic Regression</span></div>
-        </div>
-        <div class="project__foot"><a class="btn btn--ghost" href="https://github.com/affhan12/ML-CourseWork/tree/main/US_Accidents" target="_blank" rel="noopener noreferrer">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div>
-      </article>
-
-      <article class="project reveal">
-        <div class="project__head"><span class="project__type">Machine Learning · ML1 Assignment</span></div>
-        <div class="project__body">
-          <h3>Titanic Survival Prediction</h3>
-          <p>Predicted passenger survival with Logistic Regression and a tuned Random Forest. The Random Forest reached 81.6% accuracy and the Logistic Regression a ROC-AUC of 0.859.</p>
-          <div class="chips"><span class="tag tag--cyan">Python</span><span class="tag tag--cyan">Random Forest</span><span class="tag tag--cyan">Logistic Regression</span></div>
-        </div>
-        <div class="project__foot"><a class="btn btn--ghost" href="https://github.com/affhan12/ML-CourseWork/blob/main/ML-1/Titanic%20Dataset%20Prediction_Assignment.ipynb" target="_blank" rel="noopener noreferrer">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div>
-      </article>
-
-      <article class="project reveal">
-        <div class="project__head"><span class="project__type">Software Project</span></div>
-        <div class="project__body">
-          <h3>Air Ticket Booking System</h3>
-          <p>An academic software project designed to manage flight booking operations.</p>
-          <div class="chips"><span class="tag">Java</span><span class="tag">MySQL</span></div>
+        <div class="project__foot">
+          <a class="btn btn--ghost" href="https://tenderiq-bd.onrender.com/login" target="_blank" rel="noopener noreferrer">Live demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          <a class="btn btn--ghost" href="https://github.com/affhan12/TenderIQ-Bangladesh-Public" target="_blank" rel="noopener noreferrer">GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
         </div>
       </article>
 
       <article class="project reveal">
-        <div class="project__head"><span class="project__type">Software Project</span></div>
+        <div class="project__head"><span class="project__type">Software &amp; Web</span></div>
         <div class="project__body">
-          <h3>Restaurant Management System</h3>
-          <p>A basic restaurant management application developed as an academic project.</p>
-          <div class="chips"><span class="tag">C</span></div>
-        </div>
-      </article>
-
-      <article class="project reveal">
-        <div class="project__head"><span class="project__type">Web Application</span></div>
-        <div class="project__body">
-          <h3>BMI Calculator</h3>
-          <p>A web-based application that calculates Body Mass Index.</p>
-          <div class="chips"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+          <h3>Other Academic Projects</h3>
+          <ul class="mini-list">
+            <li><div><strong>Air Ticket Booking System</strong><p>Manages flight booking operations.</p></div><div class="chips"><span class="tag">Java</span><span class="tag">MySQL</span></div></li>
+            <li><div><strong>Restaurant Management System</strong><p>A basic restaurant management application.</p></div><div class="chips"><span class="tag">C</span></div></li>
+            <li><div><strong>BMI Calculator</strong><p>A web app that calculates Body Mass Index.</p></div><div class="chips"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div></li>
+          </ul>
         </div>
       </article>
 
     </div>
+
+    <dialog class="modal" id="mlDialog" aria-labelledby="mlDialogTitle">
+      <div class="modal__head">
+        <div>
+          <span class="eyebrow">ML Course Projects</span>
+          <h3 id="mlDialogTitle">Machine learning and data science notebooks</h3>
+        </div>
+        <button type="button" class="modal__close" data-close aria-label="Close">&times;</button>
+      </div>
+      <div class="modal__body">
+        <article class="proj-item">
+          <span class="proj-item__course">ML1 · Lab Final</span>
+          <h4>Stroke Prediction</h4>
+          <p>Compared seven classification models on a dataset of 5,109 patients. Handled class imbalance and judged models by ROC-AUC and stroke recall instead of accuracy alone. The tuned Logistic Regression reached a ROC-AUC of 0.842.</p>
+          <div class="chips"><span class="tag tag--cyan">Python</span><span class="tag tag--cyan">scikit-learn</span><span class="tag tag--cyan">XGBoost</span><span class="tag tag--cyan">Logistic Regression</span></div>
+          <a class="btn btn--ghost" href="https://github.com/affhan12/ML-CourseWork/blob/main/ML-1/Stroke_Prediction_ML1_tuned.ipynb" target="_blank" rel="noopener noreferrer">View notebook <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </article>
+        <article class="proj-item">
+          <span class="proj-item__course">ML1 · Assignment</span>
+          <h4>Titanic Survival Prediction</h4>
+          <p>Predicted passenger survival with Logistic Regression and a tuned Random Forest. The Random Forest reached 81.6% accuracy and the Logistic Regression a ROC-AUC of 0.859.</p>
+          <div class="chips"><span class="tag tag--cyan">Python</span><span class="tag tag--cyan">Random Forest</span><span class="tag tag--cyan">Logistic Regression</span></div>
+          <a class="btn btn--ghost" href="https://github.com/affhan12/ML-CourseWork/blob/main/ML-1/Titanic%20Dataset%20Prediction_Assignment.ipynb" target="_blank" rel="noopener noreferrer">View notebook <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </article>
+        <article class="proj-item">
+          <span class="proj-item__course">ML2 · Team Project</span>
+          <h4>Weight Initialization in Deep MLPs</h4>
+          <p>Trained a 5-layer PyTorch network on the make_moons dataset with four weight-initialization methods and tracked loss, gradients and dead ReLU neurons. He initialization reached 98.5% test accuracy. Built with teammates Fariha and Tapti.</p>
+          <div class="chips"><span class="tag tag--cyan">Python</span><span class="tag tag--cyan">PyTorch</span><span class="tag tag--cyan">Deep Learning</span></div>
+          <a class="btn btn--ghost" href="https://github.com/affhan12/ML-CourseWork/blob/main/ML-1/Project_8_ml2.ipynb" target="_blank" rel="noopener noreferrer">View notebook <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </article>
+        <article class="proj-item">
+          <span class="proj-item__course">Data Science</span>
+          <h4>US Accident Data Analysis</h4>
+          <p>Predicted accident severity from location, time, weather and road features in the US Accidents dataset (2016–2023). Compared four models after preprocessing and exploratory analysis. XGBoost reached 93.4% accuracy and an F1 score of 0.93.</p>
+          <div class="chips"><span class="tag tag--cyan">Python</span><span class="tag tag--cyan">XGBoost</span><span class="tag tag--cyan">KNN</span><span class="tag tag--cyan">Decision Tree</span><span class="tag tag--cyan">Logistic Regression</span></div>
+          <a class="btn btn--ghost" href="https://github.com/affhan12/ML-CourseWork/tree/main/US_Accidents" target="_blank" rel="noopener noreferrer">View notebook <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </article>
+      </div>
+      <div class="modal__foot">
+        <a class="btn btn--primary btn--sm" href="https://github.com/affhan12/ML-CourseWork" target="_blank" rel="noopener noreferrer">All notebooks on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      </div>
+    </dialog>
   </div>
 </section>
 

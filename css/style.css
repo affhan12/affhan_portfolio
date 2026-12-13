@@ -333,3 +333,31 @@ a.contact__item:hover { background: rgba(255, 255, 255, .1); transform: translat
 .media figcaption { display: flex; flex-direction: column; gap: .2rem; padding: .8rem .3rem .2rem; font-size: .85rem; color: #9fb2d0; }
 .media figcaption strong { color: #fff; font-size: .95rem; }
 @media (max-width: 860px) { .research-media { grid-template-columns: 1fr; } }
+
+/* Grouped projects */
+.projects { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); align-items: stretch; }
+.project__foot { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; padding-bottom: 1.5rem; }
+.btn--sm { padding: .55rem 1rem; font-size: .88rem; }
+.mini-list { display: grid; gap: 1rem; }
+.mini-list li { display: grid; gap: .5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border); }
+.mini-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+.mini-list strong { font-size: .98rem; color: var(--navy-900); }
+.mini-list p { font-size: .9rem; margin-top: .1rem; }
+.mini-list .chips { margin-top: 0; }
+
+/* Dialog */
+.modal { border: 0; padding: 0; border-radius: 18px; width: min(780px, calc(100% - 2rem)); max-height: min(86vh, 900px); box-shadow: var(--shadow-lg); color: var(--text); background: #fff; overflow: hidden; }
+.modal[open] { display: flex; flex-direction: column; }
+.modal::backdrop { background: rgba(10, 22, 40, .62); backdrop-filter: blur(3px); }
+.modal__head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; padding: 1.5rem 1.6rem 1rem; border-bottom: 1px solid var(--border); }
+.modal__head h3 { font-size: 1.25rem; }
+.modal__close { flex: none; width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--border); background: #fff; font-size: 1.5rem; line-height: 1; color: var(--navy-800); cursor: pointer; }
+.modal__close:hover { background: var(--blue-100); }
+.modal__body { overflow-y: auto; padding: 1.2rem 1.6rem; display: grid; gap: 1rem; }
+.proj-item { padding: 1.2rem 1.3rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-soft); display: grid; gap: .6rem; justify-items: start; }
+.proj-item__course { font-size: .72rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--blue-500); }
+.proj-item h4 { font-family: "Poppins", sans-serif; font-size: 1.05rem; margin: 0; color: var(--navy-900); }
+.proj-item p { color: var(--muted); font-size: .94rem; }
+.proj-item .btn { padding-left: 0; }
+.modal__foot { padding: 1rem 1.6rem 1.4rem; border-top: 1px solid var(--border); }
+body.modal-open { overflow: hidden; }

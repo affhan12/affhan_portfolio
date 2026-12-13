@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Md. Affhan Anwar Bhuiyan | Aspiring Data Scientist &amp; ML Engineer</title>
   <meta name="description" content="Academic portfolio of Md. Affhan Anwar Bhuiyan, Software Engineering student at Daffodil International University, aspiring Data Scientist and Machine Learning Engineer." />
-  <meta name="theme-color" content="#0a1628" />
+  <meta name="theme-color" content="#07141f" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
@@ -39,7 +39,7 @@
 <main>
 
 <!-- ============ HERO ============ -->
-<section class="hero" id="home">
+<section class="hero" id="home" data-ml="kmeans" data-ml-tone="dark">
   <div class="container hero__grid">
     <div class="reveal">
       <h1>Md. Affhan<br /><span>Anwar Bhuiyan</span></h1>
@@ -73,7 +73,7 @@
 </section>
 
 <!-- ============ ABOUT + EDUCATION + INTERESTS ============ -->
-<section class="section" id="about">
+<section class="section" id="about" data-ml="neural" data-ml-tone="dim">
   <div class="container">
     <div class="section-head reveal">
       <span class="eyebrow">About Me</span>
@@ -115,7 +115,7 @@
 </section>
 
 <!-- ============ SKILLS ============ -->
-<section class="section section--soft" id="skills">
+<section class="section section--soft" id="skills" data-ml="training" data-ml-tone="dim">
   <div class="container">
     <div class="section-head reveal">
       <span class="eyebrow">Technical Skills</span>
@@ -123,11 +123,13 @@
       <p>Bars show how many of my eight projects use each skill.</p>
     </div>
     <div class="skills-grid">
-      <div class="card reveal">
+      <div class="card reveal" style="--orb: var(--cyan-500)">
+        <span class="blk-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg></span>
         <h3>Languages &amp; Web</h3>
         <div class="skill-rows"><div class="skill"><div class="skill__row"><span>Python</span><small>5 of 8</small></div><div class="skill__bar"><i style="--w:62.5%"></i></div></div><div class="skill"><div class="skill__row"><span>Java</span><small>1 of 8</small></div><div class="skill__bar"><i style="--w:12.5%"></i></div></div><div class="skill"><div class="skill__row"><span>C</span><small>1 of 8</small></div><div class="skill__bar"><i style="--w:12.5%"></i></div></div><div class="skill"><div class="skill__row"><span>JavaScript</span><small>1 of 8</small></div><div class="skill__bar"><i style="--w:12.5%"></i></div></div><div class="skill"><div class="skill__row"><span>HTML</span><small>1 of 8</small></div><div class="skill__bar"><i style="--w:12.5%"></i></div></div><div class="skill"><div class="skill__row"><span>CSS</span><small>1 of 8</small></div><div class="skill__bar"><i style="--w:12.5%"></i></div></div><div class="skill"><div class="skill__row"><span>R</span><small>Core skill</small></div></div><div class="skill"><div class="skill__row"><span>PHP</span><small>Core skill</small></div></div><div class="skill"><div class="skill__row"><span>Laravel</span><small>Core skill</small></div></div></div>
       </div>
-      <div class="card reveal">
+      <div class="card reveal" style="--orb: var(--violet-400)">
+        <span class="blk-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span>
         <h3>Libraries &amp; Tools</h3>
         <dl class="tools">
           <div><dt>Data</dt><dd>pandas, NumPy, SciPy, Beautiful Soup</dd></div>
@@ -142,7 +144,7 @@
 </section>
 
 <!-- ============ 5. PROJECTS ============ -->
-<section class="section" id="projects">
+<section class="section" id="projects" data-ml="tree" data-ml-tone="dim">
   <div class="container">
     <div class="section-head reveal">
       <span class="eyebrow">Academic Projects</span>
@@ -151,9 +153,10 @@
     </div>
     <div class="projects">
 
-      <article class="project reveal">
+      <article class="project reveal" style="--orb: var(--cyan-500)">
         <div class="project__head"><span class="project__type">Machine Learning · Data Science</span></div>
         <div class="project__body">
+          <span class="blk-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="12" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="12" cy="19" r="2"/><path d="M12 7v10M7 12h10M6.5 10.5l4-4M13.5 17.5l4-4"/></svg></span>
           <h3>ML Course Projects</h3>
           <p>Four notebooks from my machine learning and data science courses: stroke prediction, Titanic survival, weight initialization in deep networks and US accident severity.</p>
           <div class="chips"><span class="tag tag--cyan">Python</span><span class="tag tag--cyan">scikit-learn</span><span class="tag tag--cyan">XGBoost</span><span class="tag tag--cyan">PyTorch</span></div>
@@ -164,9 +167,10 @@
         </div>
       </article>
 
-      <article class="project reveal">
+      <article class="project reveal" style="--orb: var(--violet-400)">
         <div class="project__head"><span class="project__type">Software Engineering · SE-331</span></div>
         <div class="project__body">
+          <span class="blk-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></span>
           <h3>TenderIQ Bangladesh</h3>
           <p>A full-stack platform that classifies public e-GP tenders into 10 procurement domains and gives companies a rule-based preliminary eligibility check. The demo runs on Render's free plan, so the first load can be slow. AI assistance is documented in the repository.</p>
           <div class="chips"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">MySQL</span><span class="tag">scikit-learn</span></div>
@@ -177,9 +181,10 @@
         </div>
       </article>
 
-      <article class="project reveal">
+      <article class="project reveal" style="--orb: #22d3ee">
         <div class="project__head"><span class="project__type">Software &amp; Web</span></div>
         <div class="project__body">
+          <span class="blk-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></span>
           <h3>Other Academic Projects</h3>
           <ul class="mini-list">
             <li><div><strong>Air Ticket Booking System</strong><p>Manages flight booking operations.</p></div><div class="chips"><span class="tag">Java</span><span class="tag">MySQL</span></div></li>
@@ -200,28 +205,28 @@
         <button type="button" class="modal__close" data-close aria-label="Close">&times;</button>
       </div>
       <div class="modal__body">
-        <article class="proj-item">
+        <article class="proj-item" style="--orb: var(--cyan-500)">
           <span class="proj-item__course">ML1 · Lab Final</span>
           <h4>Stroke Prediction</h4>
           <p>Compared seven classification models on a dataset of 5,109 patients. Handled class imbalance and judged models by ROC-AUC and stroke recall instead of accuracy alone. The tuned Logistic Regression reached a ROC-AUC of 0.842.</p>
           <div class="chips"><span class="tag tag--cyan">Python</span><span class="tag tag--cyan">scikit-learn</span><span class="tag tag--cyan">XGBoost</span><span class="tag tag--cyan">Logistic Regression</span></div>
           <a class="btn btn--ghost" href="https://github.com/affhan12/ML-CourseWork/blob/main/ML-1/Stroke_Prediction_ML1_tuned.ipynb" target="_blank" rel="noopener noreferrer">View Notebook <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
         </article>
-        <article class="proj-item">
+        <article class="proj-item" style="--orb: var(--violet-400)">
           <span class="proj-item__course">ML1 · Assignment</span>
           <h4>Titanic Survival Prediction</h4>
           <p>Predicted passenger survival with Logistic Regression and a tuned Random Forest. The Random Forest reached 81.6% accuracy and the Logistic Regression a ROC-AUC of 0.859.</p>
           <div class="chips"><span class="tag tag--cyan">Python</span><span class="tag tag--cyan">Random Forest</span><span class="tag tag--cyan">Logistic Regression</span></div>
           <a class="btn btn--ghost" href="https://github.com/affhan12/ML-CourseWork/blob/main/ML-1/Titanic%20Dataset%20Prediction_Assignment.ipynb" target="_blank" rel="noopener noreferrer">View Notebook <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
         </article>
-        <article class="proj-item">
+        <article class="proj-item" style="--orb: #22d3ee">
           <span class="proj-item__course">ML2 · Team Project</span>
           <h4>Weight Initialization in Deep MLPs</h4>
           <p>Trained a 5-layer PyTorch network on the make_moons dataset with four weight-initialization methods and tracked loss, gradients and dead ReLU neurons. He initialization reached 98.5% test accuracy. Built with teammates Fariha and Tapti.</p>
           <div class="chips"><span class="tag tag--cyan">Python</span><span class="tag tag--cyan">PyTorch</span><span class="tag tag--cyan">Deep Learning</span></div>
           <a class="btn btn--ghost" href="https://github.com/affhan12/ML-CourseWork/blob/main/ML-1/Project_8_ml2.ipynb" target="_blank" rel="noopener noreferrer">View Notebook <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
         </article>
-        <article class="proj-item">
+        <article class="proj-item" style="--orb: var(--cyan-500)">
           <span class="proj-item__course">Data Science</span>
           <h4>US Accident Data Analysis</h4>
           <p>Predicted accident severity from location, time, weather and road features in the US Accidents dataset (2016–2023). Compared four models after preprocessing and exploratory analysis. XGBoost reached 93.4% accuracy and an F1 score of 0.93.</p>
@@ -243,7 +248,7 @@
       <span class="eyebrow">Research &amp; Achievements</span>
       <h2>Research Poster Presentation</h2>
     </div>
-    <article class="paper reveal">
+    <article class="paper reveal" style="--orb: var(--violet-400)">
       <div>
         <span class="paper__kicker">Research Poster · July 12, 2026</span>
         <h3>AI Business Consultant for SMEs</h3>
@@ -270,7 +275,7 @@
 </section>
 
 <!-- ============ CAREER GOALS ============ -->
-<section class="section" id="goals">
+<section class="section" id="goals" data-ml="descent" data-ml-tone="dim">
   <div class="container">
     <div class="section-head reveal">
       <span class="eyebrow">Career Goals</span>
@@ -316,5 +321,6 @@
 </button>
 
 <script src="js/main.js"></script>
+<script src="js/ml-bg.js" defer></script>
 </body>
 </html>

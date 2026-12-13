@@ -104,7 +104,7 @@ p { margin: 0; }
 .hero__intro { margin-top: 1rem; max-width: 520px; color: var(--muted); font-size: 1.02rem; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.8rem; }
 .hero__links { display: flex; flex-wrap: wrap; gap: .3rem; margin-top: 1rem; margin-left: -.8rem; }
-.avatar { justify-self: center; width: min(320px, 78vw); aspect-ratio: 1; }
+.avatar { position: relative; justify-self: center; width: min(320px, 78vw); aspect-ratio: 1; }
 .avatar__frame { width: 100%; height: 100%; border-radius: 22px; overflow: hidden; background: linear-gradient(160deg, var(--navy-800), var(--navy-700)); box-shadow: var(--shadow-lg); border-bottom: 4px solid var(--cyan-500); }
 .avatar__frame img { width: 100%; height: 100%; object-fit: cover; }
 
@@ -256,3 +256,13 @@ body.modal-open { overflow: hidden; }
 .tools { display: grid; gap: 1rem; margin: 0; }
 .tools div { display: grid; gap: .25rem; }
 .tools dd { margin: 0; color: var(--navy-800); font-size: .93rem; font-weight: 500; line-height: 1.55; }
+
+/* Floating labels on the profile photo */
+.avatar::before { content: ""; position: absolute; inset: -12px; border-radius: 26px; border: 1.5px dashed #b6c8e6; transform: rotate(4deg); pointer-events: none; }
+.avatar__frame { position: relative; }
+.avatar__chip { position: absolute; z-index: 2; background: #fff; border-radius: 12px; padding: .55rem .9rem; box-shadow: var(--shadow-md); font-size: .8rem; font-weight: 600; color: var(--navy-800); display: flex; align-items: center; gap: .5rem; white-space: nowrap; animation: float 6s ease-in-out infinite; }
+.avatar__chip svg { width: 18px; height: 18px; color: var(--cyan-500); flex: none; }
+.avatar__chip--a { left: -24px; bottom: 40px; }
+.avatar__chip--b { right: -20px; top: 32px; animation-delay: -3s; }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+@media (max-width: 560px) { .avatar__chip--a { left: -6px; } .avatar__chip--b { right: -6px; } }

@@ -317,3 +317,8 @@ a.contact__item:hover { background: rgba(255, 255, 255, .1); transform: translat
   .skill__bar i { width: var(--w) !important; }
 }
 @media print { .nav, .to-top { display: none; } .reveal { opacity: 1; transform: none; } }
+
+.inline-link { color: var(--blue-500); text-decoration: underline; text-underline-offset: 3px; }
+.inline-link:hover { color: var(--blue-600); }
+.project__head { min-height: 56px; }
+.project__foot { display: flex; flex-wrap: wrap; gap: .4rem; }

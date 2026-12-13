@@ -463,3 +463,31 @@ h1, h2, h3, h4 { color: #fff; }
   .thumb { width: 42%; } .thumb--wide { width: 58%; }
   .thumb span { font-size: .66rem; padding: .9rem .5rem .4rem; }
 }
+
+/* ==========================================================
+   Silk Scroll (styles used only when js/silk.js is active)
+   ========================================================== */
+/* Headings rise word by word from behind a mask */
+.silk .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .1em; margin-bottom: -.1em; }
+.silk .w > span { display: inline-block; transform: translateY(110%) rotate(4deg); transform-origin: 0 100%; transition: transform 1s cubic-bezier(.16, .84, .24, 1); }
+.silk .reveal.in .w > span, .silk .in .w > span { transform: none; }
+/* Blocks open like a curtain from the bottom */
+.silk .card.reveal, .silk .project.reveal, .silk .paper.reveal { opacity: 1; clip-path: inset(100% 0 0 0 round 14px); transform: translateY(40px);
+  transition: clip-path 1.1s cubic-bezier(.16, .84, .24, 1), transform 1.1s cubic-bezier(.16, .84, .24, 1), box-shadow .4s; }
+.silk .card.reveal.in, .silk .project.reveal.in, .silk .paper.reveal.in { clip-path: inset(-80px); }
+.silk .card.reveal.in:not(:hover), .silk .project.reveal.in:not(:hover), .silk .paper.reveal.in:not(:hover) { transform: none; }
+.silk .reveal:not(.card):not(.project):not(.paper) { transform: translateY(26px); transition: opacity .9s ease, transform .9s cubic-bezier(.16, .84, .24, 1); }
+.silk .reveal.in:not(.card):not(.project):not(.paper) { transform: none; }
+.hero__grid { will-change: transform, opacity; }
+
+/* Menu links: gradient underline that draws in */
+.nav__links a:not(.nav__cta) { position: relative; }
+.nav__links a:not(.nav__cta)::after {
+  content: ""; position: absolute; left: .85rem; right: .85rem; bottom: .25rem; height: 2px; border-radius: 2px;
+  background: linear-gradient(90deg, var(--cyan-500), var(--violet-400));
+  transform: scaleX(0); transform-origin: left; transition: transform .45s cubic-bezier(.2, .8, .2, 1);
+}
+.nav__links a.active:not(.nav__cta)::after, .nav__links a:not(.nav__cta):hover::after { transform: scaleX(1); }
+@media (max-width: 860px) { .nav__links a:not(.nav__cta)::after { left: .75rem; right: auto; width: 2.2rem; bottom: .45rem; } }
+.silk .card.reveal.in:hover, .silk .project.reveal.in:hover { transform: translateY(-6px) rotate(-.35deg); }
+.silk .paper.reveal.in:hover { transform: translateY(-4px); }
